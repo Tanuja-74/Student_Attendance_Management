@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="take_attendance" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="376696e6-e670-4efb-ad34-9a958f9fb27d">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     admin_take_attendance1.`id` AS admin_take_attendance1_id,
+     admin_take_attendance1.`Date` AS admin_take_attendance1_Date,
+     admin_take_attendance1.`Student_ID` AS admin_take_attendance1_Student_ID,
+     admin_take_attendance1.`Student_Name` AS admin_take_attendance1_Student_Name,
+     admin_take_attendance1.`Branch` AS admin_take_attendance1_Branch,
+     admin_take_attendance1.`Class` AS admin_take_attendance1_Class,
+     admin_take_attendance1.`Status` AS admin_take_attendance1_Status
+FROM
+     `admin_take_attendance1` admin_take_attendance1]]>
+	</queryString>
+	<field name="admin_take_attendance1_id" class="java.lang.Integer"/>
+	<field name="admin_take_attendance1_Date" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Student_ID" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Student_Name" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Branch" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Class" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Status" class="java.lang.String"/>
+	<group name="admin_take_attendance1_id">
+		<groupExpression><![CDATA[$F{admin_take_attendance1_id}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="86" splitType="Stretch">
+			<staticText>
+				<reportElement x="342" y="66" width="112" height="20" uuid="6ce12b48-ebfe-4fcf-a2ae-43bda2c50b74"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[List of Attendance]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="255" y="25" width="308" height="24" uuid="25cab9d5-d999-4c24-b76c-fbae81f6be18"/>
+				<textElement>
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Student Attendance Management System]]></text>
+			</staticText>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="702" y="0" width="100" height="20" uuid="bf89ce1f-3a39-4d76-b7d6-708eb1a111ac"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="34" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="51" splitType="Stretch">
+			<staticText>
+				<reportElement x="46" y="0" width="45" height="20" uuid="27013415-42d7-466d-9436-558d184ca12f"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="128" y="0" width="57" height="20" uuid="55252231-0bb0-47ef-bbfe-514d9525019f"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="226" y="0" width="70" height="20" uuid="fa9a9ded-d564-45fa-8e0d-791cc71bf403"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Student_ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="342" y="0" width="85" height="20" uuid="e926f1c7-e252-4504-a6c0-5b9c92dc09cd"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Student_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="478" y="0" width="65" height="20" uuid="2873168c-d632-4799-af7d-76e559c9fdba"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Branch]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="585" y="0" width="60" height="20" uuid="bccdfb4d-ce03-4e4c-a46e-3c6646616a14"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Class]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="689" y="0" width="58" height="20" uuid="79ebcc27-3ee2-4b84-9c7f-981ee0f193e0"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Status]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="45" splitType="Stretch">
+			<textField>
+				<reportElement x="46" y="0" width="45" height="20" uuid="4966e3e4-2daf-448a-9d8c-69ba03b93e4a"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="128" y="0" width="47" height="20" uuid="cf8d8e2e-dd25-4cdd-8e44-f34f86139d9f"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Date}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="237" y="0" width="48" height="20" uuid="5291efc2-5e60-4693-8675-064a8b304b0e"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Student_ID}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="329" y="0" width="115" height="20" uuid="6d37d2e3-1f22-4eaa-a56b-a167fa0f4a1f"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Student_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="478" y="0" width="50" height="20" uuid="491f3d32-6fa5-4e2d-b97a-fb754b73a392"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Branch}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="601" y="0" width="34" height="20" uuid="f7c4800e-2c40-4e8c-b5b7-ae9c797a6f57"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Class}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="689" y="0" width="45" height="20" uuid="f5bf89da-3eb4-4c21-b7b6-4f4e1c5e1fa0"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Status}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="id_signup" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="6b0d355f-55c0-425b-8a9f-7222096aaeac">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="id" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[SELECT
+     signup.`id` AS signup_id,
+     signup.`Role` AS signup_Role,
+     signup.`Username` AS signup_Username,
+     signup.`First_Name` AS signup_First_Name,
+     signup.`Last_Name` AS signup_Last_Name,
+     signup.`Email` AS signup_Email,
+     signup.`Password` AS signup_Password,
+     signup.`con_Pass` AS signup_con_Pass
+FROM
+     `signup` signup
+Where id = $P{id}]]>
+	</queryString>
+	<field name="signup_id" class="java.lang.Integer"/>
+	<field name="signup_Role" class="java.lang.String"/>
+	<field name="signup_Username" class="java.lang.String"/>
+	<field name="signup_First_Name" class="java.lang.String"/>
+	<field name="signup_Last_Name" class="java.lang.String"/>
+	<field name="signup_Email" class="java.lang.String"/>
+	<field name="signup_Password" class="java.lang.String"/>
+	<field name="signup_con_Pass" class="java.lang.String"/>
+	<group name="signup_id">
+		<groupExpression><![CDATA[$F{signup_id}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="100" height="20" uuid="0b180174-7e50-43c1-8f64-f85fca0bb466"/>
+				<text><![CDATA[signup_id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="100" y="0" width="100" height="20" uuid="ee03adb4-8b55-461f-9aba-c5af9fa689a9"/>
+				<text><![CDATA[signup_Role]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="200" y="0" width="100" height="20" uuid="944bd724-59cb-4901-901d-58fffbc4f346"/>
+				<text><![CDATA[signup_Username]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="300" y="0" width="100" height="20" uuid="74ff3f75-26eb-4767-8f7f-637509839b6b"/>
+				<text><![CDATA[signup_First_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="400" y="0" width="100" height="20" uuid="221baa0a-1c78-4d74-bb04-d768f43e1be9"/>
+				<text><![CDATA[signup_Last_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="500" y="0" width="100" height="20" uuid="b884a990-ce1b-4a59-a5e6-9d8fdfc35183"/>
+				<text><![CDATA[signup_Email]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="600" y="0" width="100" height="20" uuid="6e80c242-59e2-4f0b-a241-888df9489fb7"/>
+				<text><![CDATA[signup_Password]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="700" y="0" width="100" height="20" uuid="05fa2a64-cfef-4d19-99a9-b0adf8dde55b"/>
+				<text><![CDATA[signup_con_Pass]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="48" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="100" height="20" uuid="1c847913-a862-4b09-8d5e-64b1ee3b33fb"/>
+				<textFieldExpression><![CDATA[$F{signup_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="100" y="0" width="100" height="20" uuid="7ef3eabf-82e1-4136-aef4-2154717ae93d"/>
+				<textFieldExpression><![CDATA[$F{signup_Role}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="200" y="0" width="100" height="20" uuid="86bfa623-0d54-4a4b-9273-df6cc9a7fa77"/>
+				<textFieldExpression><![CDATA[$F{signup_Username}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="300" y="0" width="100" height="20" uuid="d0ae1202-58c4-4fe1-8407-c1d8f2ac16f7"/>
+				<textFieldExpression><![CDATA[$F{signup_First_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="400" y="0" width="100" height="20" uuid="5ae46d4d-ef5a-4e50-ad50-09368f6ec247"/>
+				<textFieldExpression><![CDATA[$F{signup_Last_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="500" y="0" width="100" height="20" uuid="c0e49c38-b8f5-458d-8eb4-5d903ecd09c8"/>
+				<textFieldExpression><![CDATA[$F{signup_Email}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="600" y="0" width="100" height="20" uuid="be3da98b-b116-4143-a3a9-678a52acb3ec"/>
+				<textFieldExpression><![CDATA[$F{signup_Password}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="700" y="0" width="100" height="20" uuid="15516fe2-31d8-4272-adbb-12dbe0819f01"/>
+				<textFieldExpression><![CDATA[$F{signup_con_Pass}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

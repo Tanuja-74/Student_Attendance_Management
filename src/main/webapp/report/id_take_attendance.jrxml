@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="id_take_attendance" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="3759b76f-f92a-4bc1-a938-1ef65cc87fc4">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="id" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[SELECT
+     admin_take_attendance1.`id` AS admin_take_attendance1_id,
+     admin_take_attendance1.`Date` AS admin_take_attendance1_Date,
+     admin_take_attendance1.`Student_ID` AS admin_take_attendance1_Student_ID,
+     admin_take_attendance1.`Student_Name` AS admin_take_attendance1_Student_Name,
+     admin_take_attendance1.`Branch` AS admin_take_attendance1_Branch,
+     admin_take_attendance1.`Class` AS admin_take_attendance1_Class,
+     admin_take_attendance1.`Status` AS admin_take_attendance1_Status
+FROM
+     `admin_take_attendance1` admin_take_attendance1
+Where id = $P{id}]]>
+	</queryString>
+	<field name="admin_take_attendance1_id" class="java.lang.Integer"/>
+	<field name="admin_take_attendance1_Date" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Student_ID" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Student_Name" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Branch" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Class" class="java.lang.String"/>
+	<field name="admin_take_attendance1_Status" class="java.lang.String"/>
+	<group name="admin_take_attendance1_id">
+		<groupExpression><![CDATA[$F{admin_take_attendance1_id}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="114" height="20" uuid="ac123ece-a9c3-4d69-bb2a-8f63dfec59d5"/>
+				<text><![CDATA[admin_take_attendance1_id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="114" y="0" width="114" height="20" uuid="deb13604-dcfc-4704-93ff-4525d6574d22"/>
+				<text><![CDATA[admin_take_attendance1_Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="228" y="0" width="114" height="20" uuid="f12aecf5-e01c-4068-8a1f-f90924656a3a"/>
+				<text><![CDATA[admin_take_attendance1_Student_ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="342" y="0" width="114" height="20" uuid="45ddf027-93ce-4b05-b57f-fc80ca51935e"/>
+				<text><![CDATA[admin_take_attendance1_Student_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="456" y="0" width="114" height="20" uuid="f5c176fa-4b48-4ab9-bbb6-91fd412dcbee"/>
+				<text><![CDATA[admin_take_attendance1_Branch]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="570" y="0" width="114" height="20" uuid="74041a47-259f-49bb-ba1d-9256e4fe02b2"/>
+				<text><![CDATA[admin_take_attendance1_Class]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="684" y="0" width="114" height="20" uuid="8bc91893-e9c5-47bd-a906-bbc43c11a06b"/>
+				<text><![CDATA[admin_take_attendance1_Status]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="44" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="114" height="20" uuid="5045da78-d1bb-4fbb-8e4b-09ef04c76bd9"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="114" y="0" width="114" height="20" uuid="d3c12c20-5e32-4f4a-ba91-0d90dc4e7fa7"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Date}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="228" y="0" width="114" height="20" uuid="b450a0c6-8161-4cb9-a98c-b8629113d2b9"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Student_ID}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="342" y="0" width="114" height="20" uuid="27bde41a-bb51-41d1-a4d2-03e121174dd8"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Student_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="456" y="0" width="114" height="20" uuid="d0cbcbfd-168f-4826-8e04-ea9d711471ab"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Branch}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="570" y="0" width="114" height="20" uuid="deeb2aec-675b-40cb-9300-bdade537285f"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Class}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="684" y="0" width="114" height="20" uuid="1ebc5c03-a70e-4a70-8e91-394e796ecf0a"/>
+				<textFieldExpression><![CDATA[$F{admin_take_attendance1_Status}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

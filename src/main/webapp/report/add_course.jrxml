@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="add_course" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="16453c71-b971-47e3-a4e2-1f4b9c1227a3">
+	<property name="ireport.zoom" value="1.3310000000000006"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     admin_add_course.`id` AS admin_add_course_id,
+     admin_add_course.`Course_Id` AS admin_add_course_Course_Id,
+     admin_add_course.`Course_Name` AS admin_add_course_Course_Name,
+     admin_add_course.`Class` AS admin_add_course_Class,
+     admin_add_course.`Course_Fee` AS admin_add_course_Course_Fee,
+     admin_add_course.`Course_Duration` AS admin_add_course_Course_Duration
+FROM
+     `admin_add_course` admin_add_course]]>
+	</queryString>
+	<field name="admin_add_course_id" class="java.lang.Integer"/>
+	<field name="admin_add_course_Course_Id" class="java.lang.String"/>
+	<field name="admin_add_course_Course_Name" class="java.lang.String"/>
+	<field name="admin_add_course_Class" class="java.lang.String"/>
+	<field name="admin_add_course_Course_Fee" class="java.lang.String"/>
+	<field name="admin_add_course_Course_Duration" class="java.lang.String"/>
+	<group name="admin_add_course_id">
+		<groupExpression><![CDATA[$F{admin_add_course_id}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="91" splitType="Stretch">
+			<staticText>
+				<reportElement x="243" y="71" width="88" height="20" uuid="a15d8bcf-8b55-4400-92e7-24cbd665df20"/>
+				<textElement>
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[List of Course]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="161" y="31" width="246" height="20" uuid="1ccf4f6d-55dd-4bbe-9cfd-f89513974bf1"/>
+				<textElement>
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Student Attendance Management System]]></text>
+			</staticText>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="467" y="0" width="88" height="20" uuid="97522db6-1fad-4d99-afb0-56aab14eab8b"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="31" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="40" splitType="Stretch">
+			<staticText>
+				<reportElement x="460" y="1" width="80" height="20" uuid="657169e5-1e20-4561-b9b3-94146f6b489c"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Course Duration]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="368" y="0" width="59" height="20" uuid="999ea40f-b760-4fe5-b5ed-d48be88f35a4"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Course Fee]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="90" y="1" width="71" height="20" uuid="e84de48b-2d1d-4e83-8620-c5a029161bfb"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Course code]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="1" width="71" height="20" uuid="78e5b95e-971a-4343-a45c-c3bebde7e176"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Course id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="276" y="1" width="70" height="20" uuid="05c9e045-295b-4b0a-8da5-eb469826fa16"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[course Class]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="184" y="0" width="71" height="20" uuid="92c575d9-0b95-4c07-84ce-b7f56e6dde17"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Course Name]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="20" width="540" height="1" uuid="1570c17c-5727-46e4-9a70-513d99072c6b"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="36" splitType="Stretch">
+			<textField>
+				<reportElement x="495" y="0" width="45" height="20" uuid="0fdb05ed-33a4-44ca-888d-473a7a03e4a8"/>
+				<textFieldExpression><![CDATA[$F{admin_add_course_Course_Duration}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="387" y="0" width="40" height="20" uuid="39aef29f-2fca-4ee6-8e5e-ad7a4550d575"/>
+				<textFieldExpression><![CDATA[$F{admin_add_course_Course_Fee}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="203" y="0" width="52" height="20" uuid="36d2628a-343a-41ac-83a6-de672a484ed8"/>
+				<textFieldExpression><![CDATA[$F{admin_add_course_Course_Id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="19" y="0" width="52" height="20" uuid="99a669be-b31a-48c8-9f0d-206559c7ab86"/>
+				<textFieldExpression><![CDATA[$F{admin_add_course_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="297" y="0" width="49" height="20" uuid="3a18e696-fa3e-4494-b841-add5c75ba737"/>
+				<textFieldExpression><![CDATA[$F{admin_add_course_Class}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="109" y="0" width="52" height="20" uuid="fb62ae0e-8006-4f74-84b2-0e882ffee50e"/>
+				<textFieldExpression><![CDATA[$F{admin_add_course_Course_Name}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

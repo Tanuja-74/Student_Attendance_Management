@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="id_subject" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="a8780e08-9573-4a9e-a45e-74ddb13d6e6d">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="id" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[SELECT
+     admin_create_subject.`Admin_Create_Subject_id` AS admin_create_subject_Admin_Create_Subject_id,
+     admin_create_subject.`Course_Name` AS admin_create_subject_Course_Name,
+     admin_create_subject.`Class` AS admin_create_subject_Class,
+     admin_create_subject.`Subject_Name` AS admin_create_subject_Subject_Name,
+     admin_create_subject.`Subject_Code` AS admin_create_subject_Subject_Code
+FROM
+     `admin_create_subject` admin_create_subject
+Where Admin_Create_Subject_id = $P{id}]]>
+	</queryString>
+	<field name="admin_create_subject_Admin_Create_Subject_id" class="java.lang.Integer"/>
+	<field name="admin_create_subject_Course_Name" class="java.lang.String"/>
+	<field name="admin_create_subject_Class" class="java.lang.String"/>
+	<field name="admin_create_subject_Subject_Name" class="java.lang.String"/>
+	<field name="admin_create_subject_Subject_Code" class="java.lang.String"/>
+	<group name="admin_create_subject_Admin_Create_Subject_id">
+		<groupExpression><![CDATA[$F{admin_create_subject_Admin_Create_Subject_id}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="160" height="20" uuid="a1e7da07-5f28-4420-bfd8-5eb250aa6203"/>
+				<text><![CDATA[admin_create_subject_Admin_Create_Subject_id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="160" y="0" width="160" height="20" uuid="c030d622-6215-430c-9706-0f1daa0a1af8"/>
+				<text><![CDATA[admin_create_subject_Course_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="320" y="0" width="160" height="20" uuid="075dc488-cc9e-4726-b9d9-1ca0c87b3612"/>
+				<text><![CDATA[admin_create_subject_Class]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="480" y="0" width="160" height="20" uuid="c79ec8f3-3215-4642-9b6b-ebc9173e9597"/>
+				<text><![CDATA[admin_create_subject_Subject_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="640" y="0" width="160" height="20" uuid="33d0d950-822c-4f6d-be72-9112ae13d839"/>
+				<text><![CDATA[admin_create_subject_Subject_Code]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="36" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="160" height="20" uuid="7c192c40-5727-44d3-8b9e-0d43857824ce"/>
+				<textFieldExpression><![CDATA[$F{admin_create_subject_Admin_Create_Subject_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="160" y="0" width="160" height="20" uuid="11be3180-bb35-4a98-bd6a-d22f77d0fdd6"/>
+				<textFieldExpression><![CDATA[$F{admin_create_subject_Course_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="320" y="0" width="160" height="20" uuid="874cf89f-9690-4933-aeea-af5953c8f206"/>
+				<textFieldExpression><![CDATA[$F{admin_create_subject_Class}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="480" y="0" width="160" height="20" uuid="dc93b224-0025-47e5-b86b-ee6d1395d1e3"/>
+				<textFieldExpression><![CDATA[$F{admin_create_subject_Subject_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="640" y="0" width="160" height="20" uuid="bf4759e9-74c8-45d0-a284-5f17259298a8"/>
+				<textFieldExpression><![CDATA[$F{admin_create_subject_Subject_Code}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,36 @@
+@charset "ISO-8859-1";
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:3px;
+  background:rgb((246, 246, 246));
+}
+
+
+.container{
+  position: relative;
+  max-width: 700px;
+  width: 150%;
+  background: ghostwhite;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 25px darkslategray;
+}
+h1{
+	padding: 3px;
+	margin-top: 3px;
+	font-size: 20px;
+}
+.table, th,td{
+	border: 1px solid black;
+	border-collapse: collapse;
+	height: 40px;
+	text-align: center;
+}
+.table{
+	font-size: 15px;
+	width: 100%;
+}
+

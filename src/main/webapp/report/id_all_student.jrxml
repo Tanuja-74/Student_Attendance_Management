@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="id_all_student" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="27d762ce-7f84-4f57-8624-edcccee0f9ff">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="id" class="java.lang.String">
+		<defaultValueExpression><![CDATA[]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[SELECT
+     admin_add_student.`id` AS admin_add_student_id,
+     admin_add_student.`Full_Name` AS admin_add_student_Full_Name,
+     admin_add_student.`Email` AS admin_add_student_Email,
+     admin_add_student.`Father_Name` AS admin_add_student_Father_Name,
+     admin_add_student.`Mother_Name` AS admin_add_student_Mother_Name,
+     admin_add_student.`Phone_No` AS admin_add_student_Phone_No,
+     admin_add_student.`Birth_Date` AS admin_add_student_Birth_Date,
+     admin_add_student.`Cast` AS admin_add_student_Cast,
+     admin_add_student.`gender` AS admin_add_student_gender,
+     admin_add_student.`Address` AS admin_add_student_Address,
+     admin_add_student.`Distric` AS admin_add_student_Distric,
+     admin_add_student.`City` AS admin_add_student_City,
+     admin_add_student.`Branch` AS admin_add_student_Branch,
+     admin_add_student.`Class` AS admin_add_student_Class
+FROM
+     `admin_add_student` admin_add_student
+Where id = $P{id}]]>
+	</queryString>
+	<field name="admin_add_student_id" class="java.lang.Integer"/>
+	<field name="admin_add_student_Full_Name" class="java.lang.String"/>
+	<field name="admin_add_student_Email" class="java.lang.String"/>
+	<field name="admin_add_student_Father_Name" class="java.lang.String"/>
+	<field name="admin_add_student_Mother_Name" class="java.lang.String"/>
+	<field name="admin_add_student_Phone_No" class="java.lang.String"/>
+	<field name="admin_add_student_Birth_Date" class="java.lang.String"/>
+	<field name="admin_add_student_Cast" class="java.lang.String"/>
+	<field name="admin_add_student_gender" class="java.lang.String"/>
+	<field name="admin_add_student_Address" class="java.lang.String"/>
+	<field name="admin_add_student_Distric" class="java.lang.String"/>
+	<field name="admin_add_student_City" class="java.lang.String"/>
+	<field name="admin_add_student_Branch" class="java.lang.String"/>
+	<field name="admin_add_student_Class" class="java.lang.String"/>
+	<group name="admin_add_student_id">
+		<groupExpression><![CDATA[$F{admin_add_student_id}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="57" height="20" uuid="a34a47ba-8c68-470b-9952-dab41c5dc275"/>
+				<text><![CDATA[admin_add_student_id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="57" y="0" width="57" height="20" uuid="5ff6958e-3601-483e-b137-78e52f0b936d"/>
+				<text><![CDATA[admin_add_student_Full_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="114" y="0" width="57" height="20" uuid="3d422b2e-ccb7-465e-9963-060cfdc51dae"/>
+				<text><![CDATA[admin_add_student_Email]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="171" y="0" width="57" height="20" uuid="ac303715-1e22-49e2-a61d-875102e62890"/>
+				<text><![CDATA[admin_add_student_Father_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="228" y="0" width="57" height="20" uuid="1c74dec1-d6ac-4746-a2c3-a05eb91dfcf3"/>
+				<text><![CDATA[admin_add_student_Mother_Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="285" y="0" width="57" height="20" uuid="ecc0e825-a2f1-45d0-a605-556ff5dc794f"/>
+				<text><![CDATA[admin_add_student_Phone_No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="342" y="0" width="57" height="20" uuid="ba266f18-c499-4a79-9284-80d821506728"/>
+				<text><![CDATA[admin_add_student_Birth_Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="399" y="0" width="57" height="20" uuid="c73eb36c-1e58-4b59-b4ca-a34018c0136c"/>
+				<text><![CDATA[admin_add_student_Cast]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="456" y="0" width="57" height="20" uuid="07d989b7-91fb-455a-8835-39d698b117ff"/>
+				<text><![CDATA[admin_add_student_gender]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="513" y="0" width="57" height="20" uuid="138f8a11-cd48-4fb3-8d11-2e32390bd5cf"/>
+				<text><![CDATA[admin_add_student_Address]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="570" y="0" width="57" height="20" uuid="c3331829-65d0-46ce-88b5-e79b43c079b8"/>
+				<text><![CDATA[admin_add_student_Distric]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="627" y="0" width="57" height="20" uuid="12eab3dc-0b42-42c7-b8fb-3c3619fa0676"/>
+				<text><![CDATA[admin_add_student_City]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="684" y="0" width="57" height="20" uuid="d7388fc4-b939-4733-92bf-131849d8d680"/>
+				<text><![CDATA[admin_add_student_Branch]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="741" y="0" width="57" height="20" uuid="66cf89f4-0a9f-452a-b29d-3632c2da2137"/>
+				<text><![CDATA[admin_add_student_Class]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="46" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="57" height="20" uuid="6ccffca7-58d2-4a7b-9082-139c800f9994"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="57" y="0" width="57" height="20" uuid="39919b2f-355e-4cda-8108-c4e2111be7bc"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Full_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="114" y="0" width="57" height="20" uuid="b79d727f-be2e-41cc-84be-db0fc6804c12"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Email}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="171" y="0" width="57" height="20" uuid="84c261d9-c682-4c96-b871-18ee5e7d8b0e"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Father_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="228" y="0" width="57" height="20" uuid="3d8cf218-8ad2-4a2b-8020-a0953eaaf40f"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Mother_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="285" y="0" width="57" height="20" uuid="4609be67-cd93-4f3e-905d-dbaf4d41cc24"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Phone_No}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="342" y="0" width="57" height="20" uuid="8035b4f8-b64d-48cd-aee5-6ac0ab8f610e"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Birth_Date}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="399" y="0" width="57" height="20" uuid="d35e8fe9-c15a-4bbd-be81-6718a5eb4cd4"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Cast}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="456" y="0" width="57" height="20" uuid="55f57b52-57ec-4eaa-8218-3e66d71a4627"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_gender}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="513" y="0" width="57" height="20" uuid="21dfbda1-3f29-4f72-a690-6c38df9df5ac"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Address}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="570" y="0" width="57" height="20" uuid="2718a7b3-d852-435f-94c1-bd54f1b27bd6"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Distric}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="627" y="0" width="57" height="20" uuid="679af4ba-cc81-4548-b566-f96b546cd831"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_City}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="684" y="0" width="57" height="20" uuid="972a89fd-d4cb-43a5-b5d9-a355872ab283"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Branch}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="741" y="0" width="57" height="20" uuid="e2c9affa-9f01-4ba6-aa0b-570519d46c8c"/>
+				<textFieldExpression><![CDATA[$F{admin_add_student_Class}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

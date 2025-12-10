@@ -1,0 +1,35 @@
+@charset "ISO-8859-1";
+body{
+	background-image: url('images/computer.jpg');
+	background-size: cover;
+	
+}
+
+.container
+{
+	height: 400px;
+	width: 400px;
+	background: rgb(255, 255, 255);
+	padding: 30px;
+	border-radius: 20px; 
+	text-align: center;
+	margin-top: 150px;
+	margin-left: 190px;
+	
+}
+.h1
+{
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 4em;
+	margin-top: 30px;
+	
+}
+img{
+	width: 60px;
+	margin-top: 60px;
+}
+p{
+	
+	font-size: 1.5rem;
+}
